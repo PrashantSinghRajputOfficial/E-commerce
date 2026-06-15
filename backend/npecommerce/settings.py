@@ -6,7 +6,7 @@ BASE_DIR = Path(__file__).resolve().parent.parent
 load_dotenv(BASE_DIR / '.env')
 SECRET_KEY = 'django-insecure-iu_h7i1n(w^_^1f5i^q(xdm1ynu+y0g*m1#fpype*bns3-i@r03'
 DEBUG = True
-ALLOWED_HOSTS = []
+ALLOWED_HOSTS = ["13.51.205.104", "localhost", "127.0.0.1", "vrindabangals.npdigitalsolution.com"]
 
 INSTALLED_APPS = [
     'django.contrib.admin',

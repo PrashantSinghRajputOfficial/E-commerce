@@ -6,7 +6,7 @@ import { analyticsApi } from "@/lib/api";
 function getSessionId(): string {
   let id = sessionStorage.getItem("vsid");
   if (!id) {
-    id = crypto.randomUUID();
+    id = Math.random().toString(36).substring(2);
     sessionStorage.setItem("vsid", id);
   }
   return id;
